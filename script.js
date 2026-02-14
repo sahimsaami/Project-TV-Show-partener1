@@ -1,5 +1,6 @@
 // You can edit ALL of the code here
 
+// List of shows to choose from
 const shows = [
   { id: 82, name: "Game of Thrones" },
   { id: 431, name: "Friends" },
